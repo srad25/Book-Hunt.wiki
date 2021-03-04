@@ -4,7 +4,6 @@ Welcome to the Group-Project wiki!
 Book Hunt is an application designed with avid readers in mind, it provides the user/reader with a number of choice to meet their next read choices from the comfort of their home.
 
 ## MVP
-### Homepage
 The homepage should provide the user with the following:
 1. Search bar 
  * The user can search using a book name, author or genre (This should be using google books API)
